@@ -1,3 +1,4 @@
+// test-stable check 2027-01-01T06:26:18
 public without sharing class DsMgdVuln {
     public static List<Account> findAccounts(String name) {
         String q = 'SELECT Id, Name FROM Account WHERE Name = \'' + name + '\'';
